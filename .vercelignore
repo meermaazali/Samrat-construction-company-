@@ -1,0 +1,10 @@
+node_modules/
+dist/
+src/
+public/
+.aistudio/
+package.json
+bun.lock
+tsconfig.json
+vite.config.ts
+.env.example
